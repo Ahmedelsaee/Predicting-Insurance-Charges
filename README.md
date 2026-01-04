@@ -1,4 +1,4 @@
-# Energy Consumption Prediction
+# Medical Insurance Charges Prediction
 
 This project aims to predict **Medical Insurance Charges** based on personal and lifestyle attributes using Machine Learning.
 The model helps estimate insurance costs given user information such as age, BMI, smoking status, and region.
